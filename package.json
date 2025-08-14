@@ -1,0 +1,34 @@
+{
+  "name": "tw-extended",
+  "description": "This package provides some extra classes to match your need.",
+  "version": "0.0.0",
+  "homepage": "https://github.com/nirvikpurkait/tw-extended#readme",
+  "exports": {
+    ".": {
+      "style": "./index.css"
+    }
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "bugs": {
+    "url": "https://github.com/nirvikpurkait/tw-extended/issues"
+  },
+  "keywords": [
+    "extended",
+    "tailwind",
+    "class"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nirvikpurkait/tw-extended.git"
+  },
+  "author": "Nirvik Purkait <nirvikpurkait@gmail.com> (https://github.com/nirvikpurkait)",
+  "license": "MIT",
+  "files": [
+    "./index.css"
+  ],
+  "peerDependencies": {
+    "tailwindcss": "^4"
+  }
+}
